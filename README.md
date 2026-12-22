@@ -91,7 +91,7 @@
 
 ## 🚀 Projects
 
-**[hadamard](https://github.com/DeconBear/hadamard)** is a family of tools built around LLM harnesses. **Hadamard Canvas (Hcanvas)** (`0.1.x`) is a local-first, AI-native canvas for engineering and research work — one document model shared by humans and agents, shipped as a desktop app plus a small CLI/HTTP surface that agents can read and patch directly, with export to HTML, PDF, PNG, PPTX, and DOCX. **Hadamard Harness** is the experimental agent runtime in the same family: a TypeScript runtime with durable sessions, tools, skills, memory, MCP, and a bridge to installed agent CLIs (Claude Code, Codex, and more).
+**[hadamard](https://github.com/DeconBear/hadamard)** is a family of tools built around LLM harnesses. **Hadamard Canvas (Hcanvas)** (`0.1.x`) is a local-first, AI-native canvas for engineering and research work — one document model shared by humans and agents, shipped as a desktop app plus a small CLI/HTTP surface that agents can read and patch directly, with export to HTML, PDF, PNG, PPTX, and DOCX. **Hadamard Harness** spans two surfaces: a standalone minimal single-agent product (six tools, approvals, durable Task/Run recovery, diff/checkpoint/verification review) and the complete Hadamard SDK and suites — the TypeScript runtime with TUI, desktop GUI, App Server, ACP, advanced modules, and bridges to installed agent CLIs (Claude Code, Codex, and more).
 
 - 📖 Docs: https://deconbear.github.io/hadamard/
 - 📦 npm: [`hadamard-canvas`](https://www.npmjs.com/package/hadamard-canvas)
@@ -102,12 +102,6 @@
 
 - 🛠️ C++17 · Qt 6 Widgets · CMake
 - 📡 Touchstone (`.s1p` / `.s2p`) import · SPICE export · English / Simplified Chinese UI
-
-**[notebook](https://github.com/DeconBear/notebook)** (🧪 Beta) is a diagram-driven learning repository — one folder per chapter — that breaks down how AI works and how to build it, covering AI, control theory, robotics, world models, information theory, quantum information, algorithms, and ROS 2. Each article focuses on a single concept readable in 20–30 minutes, and all code runs on CPU by default, so a consumer laptop is enough.
-
-- 📖 Read online: https://deconbear.github.io/notebook/
-- 🛠️ Python · PyTorch · illustrated notes + runnable code
-- 🎯 From perceptrons to LLMs: backpropagation, attention, RLHF, RAG, Bellman equations, and more
 
 **[causalwave](https://github.com/DeconBear/causalwave)** is a causal numerical solver for linearly coupled propagation equations — no training or GPU required. `marcher` solves one-way spatial propagation combined with local time evolution, `IF2` provides spatial Volterra elimination and second-order exponential time stepping for the two-level GEM model, and an optional XMDS2 interface covers input generation, isolated builds, and result reading, with derivations and reproducible validation included.
 

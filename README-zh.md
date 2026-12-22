@@ -91,7 +91,7 @@
 
 ## 🚀 项目
 
-**[hadamard](https://github.com/DeconBear/hadamard)** 是一个围绕 LLM harness 构建的工具家族。**Hadamard Canvas（Hcanvas）**（`0.1.x`）是面向工程与研究工作的 local-first、AI 原生画布 —— 人与 agent 共用同一份文档模型，以桌面应用加一个小型 CLI/HTTP 接口交付，agent 可直接读取与修改文档，并支持导出 HTML、PDF、PNG、PPTX 与 DOCX。**Hadamard Harness** 是同族的实验性 agent 运行时：TypeScript runtime，具备持久会话、工具、技能、记忆与 MCP，并通过 Bridge 对接已安装的 agent CLI（Claude Code、Codex 等）。
+**[hadamard](https://github.com/DeconBear/hadamard)** 是一个围绕 LLM harness 构建的工具家族。**Hadamard Canvas（Hcanvas）**（`0.1.x`）是面向工程与研究工作的 local-first、AI 原生画布 —— 人与 agent 共用同一份文档模型，以桌面应用加一个小型 CLI/HTTP 接口交付，agent 可直接读取与修改文档，并支持导出 HTML、PDF、PNG、PPTX 与 DOCX。**Hadamard Harness** 有两层相关能力：独立的最小单 Agent 产品（六个工具、权限审批、可恢复的 Task/Run、Diff/Checkpoint/验证证据），以及完整的 Hadamard SDK 与套件 —— TypeScript runtime，含 TUI、桌面 GUI、App Server、ACP、高级模块与对接已安装 agent CLI（Claude Code、Codex 等）的 Bridge。
 
 - 📖 文档：https://deconbear.github.io/hadamard/
 - 📦 npm：[`hadamard-canvas`](https://www.npmjs.com/package/hadamard-canvas)
@@ -102,12 +102,6 @@
 
 - 🛠️ C++17 · Qt 6 Widgets · CMake
 - 📡 Touchstone（`.s1p` / `.s2p`）导入 · SPICE 导出 · 英文 / 简体中文界面
-
-**[notebook](https://github.com/DeconBear/notebook)**（🧪 Beta 公测版）是一个图解笔记仓库 —— 一个文件夹就是一章 —— 拆解 AI 的运行逻辑和建构方式，覆盖 AI、控制论、机器人学、世界模型、信息论、量子信息、算法与 ROS 2。每篇文章只聚焦一个知识点，20–30 分钟读完，所有代码默认 CPU 运行，消费级笔记本就能跑。
-
-- 📖 在线阅读：https://deconbear.github.io/notebook/
-- 🛠️ Python · PyTorch · 图解 + 可运行代码
-- 🎯 从感知机到大模型：反向传播、注意力机制、RLHF、RAG、Bellman 方程等底层原理
 
 **[causalwave](https://github.com/DeconBear/causalwave)** 是线性耦合传播方程的因果数值求解工具，无需训练或 GPU。`marcher` 求解单向空间传播与局部时间演化组成的线性系统，`IF2` 为两能级 GEM 模型提供空间 Volterra 消元和二阶指数时间推进，并提供可选的 XMDS2 输入生成、隔离编译运行和结果读取接口，附中文推导与可复现验证。
 
